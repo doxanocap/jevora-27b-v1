@@ -29,5 +29,4 @@ it.
 ## Non-published research materials
 
 The full training corpus, raw source records, evaluation
-records, predictions and private training and evaluation implementation are not
-published. Apache-2.0 does not grant redistribution rights for them.
+records and private training and evaluation implementation are not published. Apache-2.0 does not grant redistribution rights for them.

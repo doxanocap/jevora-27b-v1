@@ -133,7 +133,7 @@ the maximum 0.028, with every choice identical. Install those kernels if you nee
 
 Development set Dev6, primary tasks: 1,028/1,500 (68.53%) over 15 tasks; it is a development measurement, not an
 independent test. No private Full score, JevBench result, final-set result or leaderboard rank is claimed. Aggregate
-values: [`assets/decision-index-v0.3.json`](assets/decision-index-v0.3.json). Raw predictions are not published.
+values: [`assets/decision-index-v0.3.json`](assets/decision-index-v0.3.json). Per-request answers and probabilities are in the [public results dataset](https://huggingface.co/datasets/kadirbekovvv/jevora-decision-index/tree/8b6de05e2a4dadfe158e00fb994ec8bac0af590d/runs/jevora-27b-v1); task texts are not included.
 
 ## Training
 
@@ -196,4 +196,4 @@ matched the research checkpoint exactly (1,844 tensors). There is no implicit do
 ## License
 
 [LICENSE](LICENSE) covers project code and derivative weights under Apache-2.0. [LICENSES.md](https://github.com/doxanocap/jevora-27b-v1/blob/main/LICENSES.md) and
-[NOTICE](https://github.com/doxanocap/jevora-27b-v1/blob/main/NOTICE) preserve upstream attribution. The release includes no training data, raw predictions, private machine paths or full research reports.
+[NOTICE](https://github.com/doxanocap/jevora-27b-v1/blob/main/NOTICE) preserve upstream attribution. The release includes no training data, private machine paths or full research reports.
