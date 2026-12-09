@@ -190,7 +190,7 @@ Pinned Hugging Face revision: [`34e7d4c6aad0abc83c1a48908ce74f10b7b79122`](https
 Package `manifest.json` SHA256: `68e44f1d66273dcdf4e94b4da3b84144fcd977f74b0fd346cbf99eabf563d97f`.
 
 Matching inference code:
-[GitHub repository](https://github.com/doxanocap/jevora-27b-v1). Before publication the package weights
+[GitHub commit `23acbff`](https://github.com/doxanocap/jevora-27b-v1/commit/23acbff053b9ffefd0aa404d8d8d9f8f18126ecb). Before publication the package weights
 matched the research checkpoint exactly (1,844 tensors). There is no implicit download or default model selection.
 
 ## License
