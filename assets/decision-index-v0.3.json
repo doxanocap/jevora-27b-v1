@@ -1,0 +1,52 @@
+{
+  "status": "complete",
+  "benchmark": "Decision Index Public",
+  "edition": "0.3",
+  "panel_id": "decision-index-0.3",
+  "model": "jevora-27b-v1-step22290",
+  "checkpoint_identity_sha256": "386d96ce5b08d4c53e5dceb62b830485d886f0d349398430aa00862620424d7b",
+  "base_model": "Qwen/Qwen3.5-27B",
+  "base_model_revision": "fc05daec18b0a78c049392ed2e771dde82bdf654",
+  "runner_revision": "25c6ec7b6b5f44a216c63c3a700de3a9c6d6699d",
+  "primary_index": 59.52,
+  "raw_index": 69.41,
+  "breadth_skill_index": 58.62,
+  "coverage": 0.997717252168966,
+  "requests": 140620,
+  "answered": 140299,
+  "unsupported": 321,
+  "errors": 0,
+  "areas": {
+    "knowledge_reasoning": {
+      "skill": 0.464,
+      "coverage": 0.9998
+    },
+    "language_understanding": {
+      "skill": 0.6356,
+      "coverage": 1.0
+    },
+    "retrieval_classification": {
+      "skill": 0.6138,
+      "coverage": 1.0
+    },
+    "tools_automation": {
+      "skill": 0.7767,
+      "coverage": 0.9995
+    },
+    "arts_human_taste": {
+      "skill": 0.4607,
+      "coverage": 0.9997
+    }
+  },
+  "official_artifact_sha256": {
+    "benchmark_summary": "1f7bdf4fcb3255c6d584942ed38cfd8d46f4bf104345bed71a390e21f58620b1",
+    "environment": "4333bd764185f0defcc9732e4306be973b16c7e7577b635abbddf1329aef8a7b",
+    "index": "4a9ba39f7a36db656cff70c16701746f29679a6a9bd7aea0ff117cdc7b9de992",
+    "results": "40310b4ff70128990ea187d6afb70587273e0035b88720bd901768e09682c4ae",
+    "scores": "0a354bf9ce84e32b25e6555632a2edab3bd2ecbf79b842e909062707b1950229",
+    "status": "c9c020bcac81b1599aee68f5c3fc2d2d73f434154978445d1c4a60dcae33be4f"
+  },
+  "evaluation_boundary": "Research-loader evaluation of the selected weights. Raw rows and predictions are not included.",
+  "source": "Operator-provided compact summary jevora-di-summary.json",
+  "median_latency_ms": 89.87527340650558
+}

@@ -1,0 +1,9 @@
+{
+  "format": "jevora-di-public-peers-v1",
+  "benchmark": "Decision Index public 0.3, skill points (0-100), chance-corrected and coverage-adjusted",
+  "subtitle": "Skill points, 0 to 100. Jevora models on the same public 0.3 panel.",
+  "footnote": "Same official runner revision and public 0.3 panel. Different base models and training runs; not a controlled scaling measurement.",
+  "models": [
+    {"name": "Jevora 9B V1.6", "public_skill": 49.83, "source": "jevora-9b-v1 docs/BENCHMARKS.md"}
+  ]
+}

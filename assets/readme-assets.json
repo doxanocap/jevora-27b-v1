@@ -1,0 +1,31 @@
+{
+  "colors": {
+    "ink": "#0B1220",
+    "mist": "#C7D0E0",
+    "paper": "#F4F6FB",
+    "pick": "#FFB020",
+    "signal": "#3D5AFE"
+  },
+  "files_sha256": {
+    "brand/avatar-512.png": "eede9f9215b40c6544c489989af10bc886e455eb5671e7827bc56d00961ce144",
+    "brand/avatar.svg": "ae4c441c1bafd8261fc273415d2dc4322f43d02b835edba886ded4e26a5fb350",
+    "brand/banner-dark.svg": "68a8411a10e9da5feb237ec4af3e578b8dd23757604b8beb669e1f62f1d638a1",
+    "brand/favicon-32.png": "5a809201fa6df30eb8ee1556215640b51d1eb9a02458fdeb904896dd90d50301",
+    "brand/favicon.svg": "285742b964460290e4059a9020ee23085875dbc6fe219f07da8fa779d3255e24",
+    "brand/logo-dark.svg": "39fbb227d95249c7fe29fef16268d9ea42f28eca17819214e15e9687e451bfeb",
+    "brand/logo.svg": "dc565ab5e575cc4262ede8f8a7dc35ec37af36490bf617d1c665b8a7adce9e35",
+    "brand/mark-dark.svg": "12322fdec7a9f80a9c0c77388b08b3eb9fc5b8312775fe87024b0de76af2cb0c",
+    "brand/mark.svg": "68399ae7269ef5e4a23e0f977ce7064947a6607fdd9c2850b5e09951fda669ab",
+    "brand/social-preview.png": "c978c47c00c981d5cf53bcc2ba1ca5acd37ac37a9eef59f737c8962f15d89d61",
+    "brand/social-preview.svg": "2f0138fcb05c993613abdb9fbb22dc472fce317b015705c02c155969e296d36f",
+    "charts/di-areas.svg": "f0bf367aa6e871a72156b3d93586dce55e14cdb9ea72a53fc43fdb9f9763d927",
+    "charts/di-comparison.svg": "11ad63c42adb466ca86481d18f1b3d21b501f963c1769448e656f53127b2d290"
+  },
+  "fonts": "Space Grotesk, Inter, JetBrains Mono (SIL OFL 1.1), embedded only as text outlines",
+  "format": "jevora-readme-assets-v1",
+  "generator": "scripts/release/readme_assets (private research repository)",
+  "inputs_sha256": {
+    "decision-index-v0.3.json": "303130d5488984c1222fe02be09edad257d57f680e7c30878ace8063f05fbcd8",
+    "di-public-0.3-peers.json": "81110babaed42a746993f4488498b7d60bc79cadc37fd62829b69d34172cdc81"
+  }
+}
